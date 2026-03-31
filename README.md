@@ -1,16 +1,23 @@
-# React + Vite
+# Interactive Call Graph Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web tool to visualize function call hierarchies in JavaScript and C#. Paste your code, click on Analyze, and explore how functions call each other through a tree view.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Parse function names
+- Build a call graph
+- Tree visualization
+- JavaScript prototype, C# prototype
+- Helps to understand code flow quickly
 
-## React Compiler
+## How to use
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Paste your code in the input area
+2. Click "Analyze"
+3. Expand function nodes to see the call hierarchy
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (frontend)
+- JavaScript parser for now
+- Future: C# parser using Roslyn (planned)
