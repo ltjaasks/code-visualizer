@@ -1,0 +1,20 @@
+.container {
+  display: flex;
+  height: 100vh; /* full screen height */
+}
+
+.input {
+  width: 50%;
+  height: 100%;
+  resize: none; /* prevents dragging resize */
+  padding: 10px;
+  font-family: monospace;
+}
+
+.output {
+  width: 50%;
+  height: 100%;
+  padding: 10px;
+  overflow: auto; /* scroll if content is large */
+  border-left: 1px solid #ccc;
+}
